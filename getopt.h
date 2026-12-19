@@ -154,6 +154,8 @@ done:
 		return 0;
 	}
 
+	optind++;
+
 	return option->val;
 }
 
@@ -253,6 +255,8 @@ done:
 		*option->flag = option->val;
 		return 0;
 	}
+
+	optind++;
 
 	return option->val;
 }
